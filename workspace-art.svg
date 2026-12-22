@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 480" fill="none">
+  <defs>
+    <radialGradient id="halo"><stop stop-color="#56e2c8" stop-opacity=".25"/><stop offset="1" stop-color="#56e2c8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#233951"/><stop offset="1" stop-color="#141c32"/></linearGradient>
+    <linearGradient id="hero" x2="1" y2="1"><stop stop-color="#175a4d"/><stop offset=".5" stop-color="#26476c"/><stop offset="1" stop-color="#46327d"/></linearGradient>
+    <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#59e2cb"/><stop offset="1" stop-color="#a99aff"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+  <ellipse cx="315" cy="238" rx="305" ry="230" fill="url(#halo)"/>
+  <g stroke="#7aa7c9" stroke-opacity=".15"><circle cx="310" cy="230" r="175"/><circle cx="310" cy="230" r="202"/>
+    <path d="M25 230h570M310 12v440M87 57l446 346M74 379L546 63" stroke-dasharray="3 8"/></g>
+  <rect x="82" y="71" width="447" height="345" rx="26" fill="#000" opacity=".5" filter="url(#shadow)"/>
+  <rect x="73" y="57" width="447" height="345" rx="26" fill="url(#panel)" stroke="#42627c"/>
+  <g fill="#59e2cb"><circle cx="99" cy="83" r="4"/><circle cx="113" cy="83" r="4" opacity=".5"/><circle cx="127" cy="83" r="4" opacity=".3"/></g>
+  <path d="M98 108h397" stroke="#38516a"/>
+  <rect x="98" y="127" width="397" height="120" rx="19" fill="url(#hero)"/>
+  <text x="117" y="153" fill="#80f0d7" font-family="system-ui,sans-serif" font-size="11" font-weight="700" letter-spacing="1.8">DAILY DESK</text>
+  <text x="117" y="183" fill="#f1f6ff" font-family="system-ui,sans-serif" font-size="24" font-weight="700">Work in focus</text>
+  <path d="M118 202h151m-151 12h109" stroke="#c7dbeb" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#8aeedc" stroke-opacity=".5"><circle cx="449" cy="182" r="37"/><circle cx="449" cy="182" r="26"/><path d="M410 182h78m-39-39v78"/></g>
+  <text x="99" y="278" fill="#f1f6ff" font-family="system-ui,sans-serif" font-size="15" font-weight="700">Projects</text>
+  <g>
+    <rect x="98" y="291" width="122" height="86" rx="13" fill="#203b42" stroke="#376057"/>
+    <rect x="235" y="291" width="122" height="86" rx="13" fill="#30294e" stroke="#584b78"/>
+    <rect x="372" y="291" width="122" height="86" rx="13" fill="#3c3034" stroke="#695247"/>
+    <path d="M111 313h29m108 0h29m108 0h29" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+    <text x="111" y="339" fill="#b7ecde" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Business</text>
+    <text x="248" y="339" fill="#d5caff" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Teaching</text>
+    <text x="385" y="339" fill="#ffd1aa" font-family="system-ui,sans-serif" font-size="12" font-weight="700">Travel</text>
+    <path d="M111 354h73m64 0h73m64 0h73" stroke="#8fa8bf" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(8 518 367)">
+    <rect x="457" y="327" width="133" height="83" rx="17" fill="#203049" stroke="#6385a5"/>
+    <circle cx="480" cy="351" r="11" fill="#1d665a"/><path d="M475 351l4 4 7-9" stroke="#59e2cb" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M500 348h65m-65 10h42m-64 22h86" stroke="#afc3dd" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g stroke="#a99aff" stroke-width="2" stroke-linecap="round"><path d="M550 83v13m-6-6h12M40 296v10m-5-5h10"/></g>
+</svg>
